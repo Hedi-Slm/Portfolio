@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Développeur Python</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="fas fa-code"></i> Développeur Python
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#technologies">Technologies</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projets">Projets</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#competences">Compétences</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-12 text-center hero-content">
+                    <h1 class="display-4 fw-bold mb-4">
+                        <i class="fab fa-python"></i> Développeur Python
+                    </h1>
+                    <p class="lead mb-4">
+                        Spécialisé en développement backend, architecture logicielle et bonnes pratiques de développement
+                    </p>
+                    <div class="mb-4">
+                        <span class="badge bg-light text-dark fs-6 me-2">Django</span>
+                        <span class="badge bg-light text-dark fs-6 me-2">REST API</span>
+                        <span class="badge bg-light text-dark fs-6 me-2">Architecture MVC</span>
+                    </div>
+                    <a href="#projets" class="btn btn-light btn-lg">
+                        Découvrir mes projets <i class="fas fa-arrow-down"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section id="technologies" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h2 class="section-title">Frameworks & Technologies</h2>
+                    <p class="lead mb-5">Technologies et outils maîtrisés pour le développement d'applications robustes</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="d-flex flex-wrap justify-content-center align-items-center">
+                        <span class="skill-badge"><i class="fab fa-python"></i> Django</span>
+                        <span class="skill-badge"><i class="fab fa-python"></i> Django REST Framework</span>
+                        <span class="skill-badge"><i class="fas fa-database"></i> SQLAlchemy</span>
+                        <span class="skill-badge"><i class="fas fa-database"></i> SQLite / PostgreSQL</span>
+                        <span class="skill-badge"><i class="fab fa-git-alt"></i> Git/GitHub</span>
+                        <span class="skill-badge"><i class="fas fa-code"></i> PEP 8 + Flake8</span>
+                        <span class="skill-badge"><i class="fas fa-vial"></i> Tests unitaires / pytest</span>
+                        <span class="skill-badge"><i class="fas fa-key"></i> JWT</span>
+                        <span class="skill-badge"><i class="fas fa-chart-line"></i> Sentry (monitoring & logs)</span>
+                        <span class="skill-badge"><i class="fab fa-docker"></i> Docker / CI-CD / Render</span>
+                        <span class="skill-badge"><i class="fas fa-layer-group"></i> MVC / MVT</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Projects Section -->
+    <section id="projets" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h2 class="section-title">Mes Projets</h2>
+                    <p class="lead mb-5">Une sélection de projets démontrant mes compétences en développement Python</p>
+                </div>
+            </div>
+
+            <!-- Project 1 -->
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card project-card">
+                        <div class="project-header">
+                            <div class="project-number">1</div>
+                            <h4 class="mb-1">Chess Tournament Manager</h4>
+                            <p class="mb-3">Architecture MVC</p>
+                            <div>
+                                <span class="project-tech">POO</span>
+                                <span class="project-tech">MVC</span>
+                                <span class="project-tech">JSON</span>
+                                <span class="project-tech">CLI</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">
+                                Gestionnaire de tournois d'échecs hors ligne, conçu avec une architecture <strong>MVC</strong> claire et maintenable.
+                            </p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success"></i> POO avancée, persistance JSON, interface CLI intuitive</li>
+                                <li><i class="fas fa-check text-success"></i> Gestion des joueurs, des tournois, des parties, des scores</li>
+                                <li><i class="fas fa-check text-success"></i> Séparation des responsabilités, sauvegarde automatique, conformité PEP 8</li>
+                            </ul>
+                            <a href="https://github.com/Hedi-Slm/Project4-MVC-Chess_tournament" class="btn btn-primary" target="_blank">
+                                <i class="fab fa-github"></i> Voir le projet
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card project-card">
+                        <div class="project-header">
+                            <div class="project-number">2</div>
+                            <h4 class="mb-1">LITRevu - Plateforme de critiques littéraires</h4>
+                            <p class="mb-3">Django Web App</p>
+                            <div>
+                                <span class="project-tech">Django</span>
+                                <span class="project-tech">MVT</span>
+                                <span class="project-tech">Responsive</span>
+                                <span class="project-tech">Forum</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">
+                                Application web Django permettant la publication et la demande de critiques littéraires (Forum).
+                            </p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success"></i> Gestion des permissions complexes, gestion des flux sociaux</li>
+                                <li><i class="fas fa-check text-success"></i> Création/modification/suppression de critiques/revues/publications</li>
+                                <li><i class="fas fa-check text-success"></i> Interface responsive, accessibilité, architecture MVT</li>
+                            </ul>
+                            <a href="https://github.com/Hedi-Slm/Project9_Django_app" class="btn btn-primary" target="_blank">
+                                <i class="fab fa-github"></i> Voir le projet
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card project-card">
+                        <div class="project-header">
+                            <div class="project-number">3</div>
+                            <h4 class="mb-1">SoftDesk API - API REST sécurisée</h4>
+                            <p class="mb-3">Django REST Framework</p>
+                            <div>
+                                <span class="project-tech">DRF</span>
+                                <span class="project-tech">JWT</span>
+                                <span class="project-tech">RGPD</span>
+                                <span class="project-tech">REST</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">
+                                API RESTful sécurisée pour la gestion de tickets et problèmes techniques.
+                            </p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success"></i> Authentification JWT, conformité RGPD, architecture REST performante</li>
+                                <li><i class="fas fa-check text-success"></i> Gestion des utilisateurs/projets/problèmes, filtres, pagination</li>
+                                <li><i class="fas fa-check text-success"></i> Permissions granulaires, documentation complète (Postman)</li>
+                            </ul>
+                            <a href="https://github.com/Hedi-Slm/SoftDesk_API" class="btn btn-primary" target="_blank">
+                                <i class="fab fa-github"></i> Voir le projet
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card project-card">
+                        <div class="project-header">
+                            <div class="project-number">4</div>
+                            <h4 class="mb-1">Epic Events CRM - Application CRM interne</h4>
+                            <p class="mb-3">Python + SQLAlchemy</p>
+                            <div>
+                                <span class="project-tech">SQLAlchemy</span>
+                                <span class="project-tech">PostgreSQL</span>
+                                <span class="project-tech">Sentry</span>
+                                <span class="project-tech">CLI</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">
+                                Développement d'un <strong>logiciel CRM interne</strong> pour l'entreprise Epic Events, en ligne de commande.
+                            </p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success"></i> Authentification sécurisée, gestion des rôles, ORM SQLAlchemy</li>
+                                <li><i class="fas fa-check text-success"></i> Gestion clients/contrats/événements, filtres, journalisation</li>
+                                <li><i class="fas fa-check text-success"></i> Sécurité avancée, architecture modulaire, logs détaillés</li>
+                            </ul>
+                            <a href="https://github.com/Hedi-Slm/Python_SQLAlchemy_backend" class="btn btn-primary" target="_blank">
+                                <i class="fab fa-github"></i> Voir le projet
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card project-card">
+                        <div class="project-header">
+                            <div class="project-number">5</div>
+                            <h4 class="mb-1">OC Lettings - Site web 2.0</h4>
+                            <p class="mb-3">Django + CI/CD + Docker</p>
+                            <div>
+                                <span class="project-tech">Django</span>
+                                <span class="project-tech">Docker</span>
+                                <span class="project-tech">CI/CD</span>
+                                <span class="project-tech">GitHub Actions</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">
+                                Refonte et déploiement d'un site vitrine pour l'entreprise Orange County Lettings.
+                            </p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success"></i> Refactorisation modulaire, réduction dette technique</li>
+                                <li><i class="fas fa-check text-success"></i> Pipeline CI/CD : GitHub Actions → Docker Hub → Render</li>
+                                <li><i class="fas fa-check text-success"></i> Documentation technique complète (Sphinx + ReadTheDocs)</li>
+                            </ul>
+                            <a href="https://github.com/OpenClassrooms-Student-Center/Python-OC-Lettings-FR" class="btn btn-primary" target="_blank">
+                                <i class="fab fa-github"></i> Voir le projet
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Competences Section -->
+    <section id="competences" class="py-5 competences-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h2 class="section-title">Compétences démontrées</h2>
+                    <p class="lead mb-5">Expertise technique acquise à travers mes projets</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-3">
+                    <div class="competence-category">
+                        <h5><i class="fas fa-sitemap"></i> Architecture logicielle</h5>
+                        <ul class="list-unstyled">
+                            <li>MVC</li>
+                            <li>MVT</li>
+                            <li>API REST</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="competence-category">
+                        <h5><i class="fas fa-shield-alt"></i> Sécurité</h5>
+                        <ul class="list-unstyled">
+                            <li>Authentification JWT</li>
+                            <li>RGPD</li>
+                            <li>Prévention injections SQL</li>
+                            <li>Gestion des rôles</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="competence-category">
+                        <h5><i class="fas fa-database"></i> Bases de données</h5>
+                        <ul class="list-unstyled">
+                            <li>ORM (Django, SQLAlchemy)</li>
+                            <li>Modélisation</li>
+                            <li>Optimisation requêtes</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="competence-category">
+                        <h5><i class="fas fa-code-branch"></i> Qualité & DevOps</h5>
+                        <ul class="list-unstyled">
+                            <li>PEP 8, tests unitaires</li>
+                            <li>Documentation, linting</li>
+                            <li>CI/CD GitHub Actions</li>
+                            <li>Docker, Render</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-5 contact-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h2 class="mb-4">Contactez-moi</h2>
+                    <p class="lead mb-4">Intéressé par mon profil ? N'hésitez pas à me contacter.</p>
+                    <div class="d-flex justify-content-center gap-3 flex-wrap">
+                        <a href="https://github.com/Hedi-Slm" class="btn btn-light" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="btn btn-light">
+                            <i class="fas fa-envelope"></i> Email
+                        </a>
+                        <a href="#" class="btn btn-light">
+                            <i class="fab fa-linkedin"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</body>
+</html>
